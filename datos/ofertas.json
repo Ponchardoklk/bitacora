@@ -1,28 +1,82 @@
 {
-  "actualizado": "2026-11-30T16:23:30.483Z",
+  "actualizado": "2026-12-01T23:19:19.508Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-11-30T16:22:26.166Z",
+      "ultimoCheck": "2026-12-01T23:18:29.197Z",
       "leidas": 99,
       "utiles": 42
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-11-30T16:22:46.153Z",
+      "ultimoCheck": "2026-12-01T23:18:34.373Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-11-30T16:23:01.700Z",
+      "ultimoCheck": "2026-12-01T23:18:50.082Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-11-30T16:23:30.452Z",
-      "leidas": 40,
-      "utiles": 31
+      "ultimoCheck": "2026-12-01T23:19:19.484Z",
+      "leidas": 39,
+      "utiles": 30
     }
   },
   "ofertas": [
+    {
+      "id": "f7daa695f303",
+      "puesto": "Deckhand Tender Mechanic 100M + Motor Yacht",
+      "empresa": null,
+      "barco": null,
+      "eslora": 100,
+      "tipo": "motor",
+      "bandera": null,
+      "zona": "espana",
+      "puerto": null,
+      "duracion": "rotacion",
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i114591/deckhand-tender-mechanic-100m--motor-yacht/",
+      "publicada": "2026-12-01T23:19:19.479Z",
+      "fechaFiable": false,
+      "texto": "Join a 100m+ motor yacht as a deckhand tender mechanic, maintaining tenders and jet skis and keeping small diesel and petrol engines running reliably. Candidates from an automotive background are welcome, with a Euro salary on a 3/1 rotation.",
+      "perfil": "embarque",
+      "score": 7,
+      "motivo": "Barco de 100 m, es tu puesto exacto, no dice en qué puerto",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
+    {
+      "id": "7bdfb15cfb44",
+      "puesto": "Deckhand/Carpenter - 90m Private M/Y",
+      "empresa": null,
+      "barco": null,
+      "eslora": 90,
+      "tipo": "motor",
+      "bandera": null,
+      "zona": "global",
+      "puerto": null,
+      "duracion": "temporada",
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i114574/deckhand-carpenter-90m-private-m-y/",
+      "publicada": "2026-12-01T23:19:19.479Z",
+      "fechaFiable": false,
+      "texto": "Join a 90m private motor yacht's professional deck team in mid-January, combining carpentry projects and maintenance with deckhand duties such as tender operations and mooring. A busy, well-run dual-season programme awaits.",
+      "perfil": "embarque",
+      "score": 8,
+      "motivo": "Barco de 90 m, es tu puesto exacto, temporada completa, no dice en qué puerto",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
     {
       "id": "ccfbaeca6912",
       "puesto": "Temporary Deckhand",
