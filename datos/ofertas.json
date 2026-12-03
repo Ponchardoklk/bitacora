@@ -1,28 +1,82 @@
 {
-  "actualizado": "2026-12-01T23:19:19.508Z",
+  "actualizado": "2026-12-03T04:27:47.857Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-12-01T23:18:29.197Z",
+      "ultimoCheck": "2026-12-03T04:26:59.125Z",
       "leidas": 99,
       "utiles": 42
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-12-01T23:18:34.373Z",
+      "ultimoCheck": "2026-12-03T04:27:04.561Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-12-01T23:18:50.082Z",
+      "ultimoCheck": "2026-12-03T04:27:20.061Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-12-01T23:19:19.484Z",
+      "ultimoCheck": "2026-12-03T04:27:47.833Z",
       "leidas": 39,
       "utiles": 30
     }
   },
   "ofertas": [
+    {
+      "id": "7015ad0cca06",
+      "puesto": "Temp Deckhand- 55m+ Private SY- New Zealand + South Pacific",
+      "empresa": null,
+      "barco": null,
+      "eslora": 55,
+      "tipo": "velero",
+      "bandera": null,
+      "zona": "global",
+      "puerto": "Auckland, NZ",
+      "duracion": null,
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i114640/temp-deckhand-55m-private-sy-new-zealand--south-pacific/",
+      "publicada": "2026-12-03T04:27:47.828Z",
+      "fechaFiable": false,
+      "texto": "Join a high-profile 55m+ private sail yacht on a temporary contract, mixing yard maintenance in Auckland with South Pacific passages. Sailing experience is essential, with potential for permanent employment.",
+      "perfil": "embarque",
+      "score": 10,
+      "motivo": "Vela de 55 m, justo tu objetivo, es tu puesto exacto",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
+    {
+      "id": "91adbda33cb0",
+      "puesto": "Deckhand 90m+ MY",
+      "empresa": null,
+      "barco": null,
+      "eslora": 90,
+      "tipo": "motor",
+      "bandera": null,
+      "zona": "caribe",
+      "puerto": null,
+      "duracion": null,
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i114623/deckhand-90m-my/",
+      "publicada": "2026-12-03T04:27:47.828Z",
+      "fechaFiable": false,
+      "texto": "Join a busy 90m+ private and charter yacht with a strong reputation, cruising the Caribbean and Mediterranean. This deckhand role covers exterior operations, maintenance, and guest activities.",
+      "perfil": "embarque",
+      "score": 7,
+      "motivo": "Barco de 90 m, es tu puesto exacto, no dice en qué puerto",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
     {
       "id": "f7daa695f303",
       "puesto": "Deckhand Tender Mechanic 100M + Motor Yacht",
