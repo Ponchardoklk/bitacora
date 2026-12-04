@@ -1,28 +1,55 @@
 {
-  "actualizado": "2026-12-03T04:27:47.857Z",
+  "actualizado": "2026-12-04T05:40:10.875Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-12-03T04:26:59.125Z",
+      "ultimoCheck": "2026-12-04T05:39:18.920Z",
       "leidas": 99,
       "utiles": 42
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-12-03T04:27:04.561Z",
+      "ultimoCheck": "2026-12-04T05:39:24.625Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-12-03T04:27:20.061Z",
+      "ultimoCheck": "2026-12-04T05:39:40.578Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-12-03T04:27:47.833Z",
-      "leidas": 39,
-      "utiles": 30
+      "ultimoCheck": "2026-12-04T05:40:10.843Z",
+      "leidas": 36,
+      "utiles": 29
     }
   },
   "ofertas": [
+    {
+      "id": "4fde94c98462",
+      "puesto": "Deckhand 55m MY",
+      "empresa": null,
+      "barco": null,
+      "eslora": 55,
+      "tipo": "motor",
+      "bandera": null,
+      "zona": "caribe",
+      "puerto": "Caribbean",
+      "duracion": null,
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i114658/deckhand-55m-my/",
+      "publicada": "2026-12-04T05:40:10.837Z",
+      "fechaFiable": false,
+      "texto": "Join a 55m private charter motor yacht as deckhand, supporting exterior operations, anchoring, tender driving, bridge watches and watersports. Exciting adventurous program with spearfishing and surfing opportunities.",
+      "perfil": "embarque",
+      "score": 7,
+      "motivo": "Barco de 55 m, es tu puesto exacto, no dice en qué puerto",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
     {
       "id": "7015ad0cca06",
       "puesto": "Temp Deckhand- 55m+ Private SY- New Zealand + South Pacific",
