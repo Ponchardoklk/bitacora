@@ -1,25 +1,25 @@
 {
-  "actualizado": "2026-12-06T14:04:36.736Z",
+  "actualizado": "2026-12-07T16:30:32.660Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-12-06T14:03:47.641Z",
+      "ultimoCheck": "2026-12-07T16:29:42.333Z",
       "leidas": 99,
       "utiles": 42
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-12-06T14:03:53.021Z",
+      "ultimoCheck": "2026-12-07T16:29:47.867Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-12-06T14:04:08.478Z",
+      "ultimoCheck": "2026-12-07T16:30:03.385Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-12-06T14:04:36.706Z",
-      "leidas": 37,
-      "utiles": 30
+      "ultimoCheck": "2026-12-07T16:30:32.632Z",
+      "leidas": 39,
+      "utiles": 31
     }
   },
   "ofertas": [
