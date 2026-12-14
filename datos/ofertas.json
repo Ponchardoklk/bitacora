@@ -1,28 +1,82 @@
 {
-  "actualizado": "2026-12-13T19:37:29.870Z",
+  "actualizado": "2026-12-14T21:49:26.347Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-12-13T19:36:41.062Z",
+      "ultimoCheck": "2026-12-14T21:48:38.884Z",
       "leidas": 0,
       "utiles": 0
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-12-13T19:36:46.378Z",
+      "ultimoCheck": "2026-12-14T21:48:42.676Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-12-13T19:37:01.813Z",
+      "ultimoCheck": "2026-12-14T21:48:58.015Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-12-13T19:37:29.826Z",
+      "ultimoCheck": "2026-12-14T21:49:26.319Z",
       "leidas": 36,
       "utiles": 29
     }
   },
   "ofertas": [
+    {
+      "id": "7cc9f578fcff",
+      "puesto": "Deckhands x 2",
+      "empresa": null,
+      "barco": null,
+      "eslora": 77,
+      "tipo": "velero",
+      "bandera": null,
+      "zona": "global",
+      "puerto": null,
+      "duracion": null,
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i114952/deckhands-x-2/",
+      "publicada": "2026-12-14T21:49:26.311Z",
+      "fechaFiable": false,
+      "texto": "Join a unique 77m research explorer refitted to yacht standards, sailing the world on long-term charters including Arctic itineraries. Two experienced deckhands are sought for fit, team-driven crew.",
+      "perfil": "embarque",
+      "score": 9,
+      "motivo": "Vela de 77 m, justo tu objetivo, es tu puesto exacto, no dice en qué puerto",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
+    {
+      "id": "9d0ca4beccd2",
+      "puesto": "Deckhand 85M",
+      "empresa": null,
+      "barco": null,
+      "eslora": 85,
+      "tipo": null,
+      "bandera": null,
+      "zona": "mediterraneo",
+      "puerto": null,
+      "duracion": "temporada",
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i114967/deckhand-85m/",
+      "publicada": "2026-12-14T21:49:26.309Z",
+      "fechaFiable": false,
+      "texto": "Join an 85m single-season Mediterranean charter yacht as a motivated Deckhand, supporting a busy charter programme with exterior upkeep, teamwork and valuable large-yacht experience.",
+      "perfil": "embarque",
+      "score": 8,
+      "motivo": "Barco de 85 m, es tu puesto exacto, temporada completa, no dice en qué puerto",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
     {
       "id": "d3ca9df7a751",
       "puesto": "Deckhand 100m SY",
