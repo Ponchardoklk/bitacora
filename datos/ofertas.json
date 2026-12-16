@@ -1,28 +1,55 @@
 {
-  "actualizado": "2026-12-16T00:50:19.289Z",
+  "actualizado": "2026-12-16T15:42:48.399Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-12-16T00:49:28.806Z",
+      "ultimoCheck": "2026-12-16T15:41:58.021Z",
       "leidas": 0,
       "utiles": 0
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-12-16T00:49:33.782Z",
+      "ultimoCheck": "2026-12-16T15:42:03.561Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-12-16T00:49:49.132Z",
+      "ultimoCheck": "2026-12-16T15:42:19.122Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-12-16T00:50:19.250Z",
+      "ultimoCheck": "2026-12-16T15:42:48.366Z",
       "leidas": 38,
       "utiles": 30
     }
   },
   "ofertas": [
+    {
+      "id": "3db34ad025cf",
+      "puesto": "Deckhand",
+      "empresa": null,
+      "barco": null,
+      "eslora": null,
+      "tipo": null,
+      "bandera": null,
+      "zona": "mediterraneo",
+      "puerto": "Liguria, Italy",
+      "duracion": "temporada",
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i115042/deckhand/",
+      "publicada": "2026-12-16T15:42:48.352Z",
+      "fechaFiable": false,
+      "texto": "Join the crew of a brand-new Azimut Grande Trideck for her inaugural season, cruising Spain, France, Italy and Greece while delivering exceptional exterior care and guest support.",
+      "perfil": "embarque",
+      "score": 7,
+      "motivo": "Es tu puesto exacto, temporada completa",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
     {
       "id": "7cc9f578fcff",
       "puesto": "Deckhands x 2",
@@ -5131,25 +5158,25 @@
       "puesto": "Deckhand",
       "empresa": null,
       "barco": null,
-      "eslora": 100,
+      "eslora": 60,
       "tipo": "motor",
       "bandera": null,
       "zona": "mediterraneo",
       "puerto": "Mediterranean",
-      "duracion": null,
+      "duracion": "temporada",
       "alojamiento": "no_indicado",
       "salarioMin": null,
       "periodo": null,
       "eng1": false,
       "pb2": false,
       "fuente": "YaCrew",
-      "url": "https://www.yacrew.com/i114631/deckhand/",
+      "url": "https://www.yacrew.com/i114760/deckhand/",
       "publicada": "2026-08-25T09:00:00.000Z",
       "fechaFiable": true,
-      "texto": "Join a well-established team aboard a 100m+ private motor yacht as a Deckhand, handling tender driving and deck maintenance. Ideal for experienced crew holding a Yachtmaster qualification.",
+      "texto": "Join a 60m+ private and charter motor yacht with a single-season itinerary and a great reputation for crew care. Ideal for driven, enthusiastic deckhands eager to learn.",
       "perfil": "embarque",
-      "score": 7,
-      "motivo": "Barco de 100 m, es tu puesto exacto, no dice en qué puerto",
+      "score": 8,
+      "motivo": "Barco de 60 m, es tu puesto exacto, temporada completa, no dice en qué puerto",
       "watchlist": null,
       "fueraDeAlcance": null
     },
