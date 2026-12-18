@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-17T11:20:20.004Z",
+  "actualizado": "2026-12-18T10:52:51.575Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-12-17T11:19:29.637Z",
+      "ultimoCheck": "2026-12-18T10:52:01.942Z",
       "leidas": 0,
       "utiles": 0
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-12-17T11:19:34.917Z",
+      "ultimoCheck": "2026-12-18T10:52:06.844Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-12-17T11:19:50.289Z",
+      "ultimoCheck": "2026-12-18T10:52:22.189Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-12-17T11:20:19.970Z",
+      "ultimoCheck": "2026-12-18T10:52:51.546Z",
       "leidas": 37,
       "utiles": 30
     }
@@ -5158,25 +5158,25 @@
       "puesto": "Deckhand",
       "empresa": null,
       "barco": null,
-      "eslora": 60,
+      "eslora": 100,
       "tipo": "motor",
       "bandera": null,
       "zona": "mediterraneo",
       "puerto": "Mediterranean",
-      "duracion": "temporada",
+      "duracion": null,
       "alojamiento": "no_indicado",
       "salarioMin": null,
       "periodo": null,
       "eng1": false,
       "pb2": false,
       "fuente": "YaCrew",
-      "url": "https://www.yacrew.com/i114760/deckhand/",
+      "url": "https://www.yacrew.com/i114631/deckhand/",
       "publicada": "2026-08-25T09:00:00.000Z",
       "fechaFiable": true,
-      "texto": "Join a 60m+ private and charter motor yacht with a single-season itinerary and a great reputation for crew care. Ideal for driven, enthusiastic deckhands eager to learn.",
+      "texto": "Join a well-established team aboard a 100m+ private motor yacht as a Deckhand, handling tender driving and deck maintenance. Ideal for experienced crew holding a Yachtmaster qualification.",
       "perfil": "embarque",
-      "score": 8,
-      "motivo": "Barco de 60 m, es tu puesto exacto, temporada completa, no dice en qué puerto",
+      "score": 7,
+      "motivo": "Barco de 100 m, es tu puesto exacto, no dice en qué puerto",
       "watchlist": null,
       "fueraDeAlcance": null
     },
