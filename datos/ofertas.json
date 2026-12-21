@@ -1,28 +1,82 @@
 {
-  "actualizado": "2026-12-20T10:30:11.241Z",
+  "actualizado": "2026-12-21T12:27:13.366Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-12-20T10:29:22.591Z",
+      "ultimoCheck": "2026-12-21T12:26:20.397Z",
       "leidas": 0,
       "utiles": 0
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-12-20T10:29:27.906Z",
+      "ultimoCheck": "2026-12-21T12:26:30.583Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-12-20T10:29:43.247Z",
+      "ultimoCheck": "2026-12-21T12:26:46.027Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-12-20T10:30:11.212Z",
-      "leidas": 38,
-      "utiles": 30
+      "ultimoCheck": "2026-12-21T12:27:13.335Z",
+      "leidas": 39,
+      "utiles": 31
     }
   },
   "ofertas": [
+    {
+      "id": "9f44cea14b38",
+      "puesto": "Deckhand • Private • Italy, 30m",
+      "empresa": null,
+      "barco": null,
+      "eslora": 30,
+      "tipo": null,
+      "bandera": null,
+      "zona": "mediterraneo",
+      "puerto": null,
+      "duracion": null,
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i115065/deckhand--private--italy-30m/",
+      "publicada": "2026-12-21T12:27:13.325Z",
+      "fechaFiable": false,
+      "texto": "Deckhand • Private • Italy, 30m",
+      "perfil": "embarque",
+      "score": 5,
+      "motivo": "30 m, por debajo de tu objetivo, es tu puesto exacto, no dice en qué puerto",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
+    {
+      "id": "978173158754",
+      "puesto": "Deckhand/Divemaster -",
+      "empresa": null,
+      "barco": null,
+      "eslora": null,
+      "tipo": null,
+      "bandera": null,
+      "zona": "global",
+      "puerto": null,
+      "duracion": null,
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i115124/deckhand-divemaster-/",
+      "publicada": "2026-12-21T12:27:13.320Z",
+      "fechaFiable": false,
+      "texto": "Join Viking Crew as a permanent deckhand and diver on a 70-metre-plus yacht, handling deck maintenance, tender operations, and guest diving activities, with generous annual leave.",
+      "perfil": "embarque",
+      "score": 4,
+      "motivo": "Es tu puesto exacto, no dice en qué puerto",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
     {
       "id": "3db34ad025cf",
       "puesto": "Deckhand",
