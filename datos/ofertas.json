@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-22T12:17:27.353Z",
+  "actualizado": "2026-12-23T11:55:45.502Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-12-22T12:16:37.425Z",
+      "ultimoCheck": "2026-12-23T11:54:57.205Z",
       "leidas": 0,
       "utiles": 0
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-12-22T12:16:42.755Z",
+      "ultimoCheck": "2026-12-23T11:55:03.560Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-12-22T12:16:58.110Z",
+      "ultimoCheck": "2026-12-23T11:55:18.885Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-12-22T12:17:27.320Z",
+      "ultimoCheck": "2026-12-23T11:55:45.468Z",
       "leidas": 37,
       "utiles": 30
     }
@@ -97,7 +97,7 @@
       "url": "https://www.yacrew.com/i115065/deckhand--private--italy-30m/",
       "publicada": "2026-12-21T12:27:13.325Z",
       "fechaFiable": false,
-      "texto": "Deckhand • Private • Italy, 30m",
+      "texto": "Enter your email address and we will email you a password reset link.",
       "perfil": "embarque",
       "score": 5,
       "motivo": "30 m, por debajo de tu objetivo, es tu puesto exacto, no dice en qué puerto",
@@ -1147,10 +1147,10 @@
       "eng1": false,
       "pb2": false,
       "fuente": "YaCrew",
-      "url": "https://www.yacrew.com/i114314/temporary-deckhand/",
+      "url": "https://www.yacrew.com/i115157/temporary-deckhand/",
       "publicada": "2026-11-23T15:31:13.517Z",
       "fechaFiable": false,
-      "texto": "Temporary deckhand joining a 100m+ private motor yacht for December; conduct exterior maintenance, tender driving, line handling, washdowns, watches and support deck team in high-tempo guest operations.",
+      "texto": "Join a busy 100m+ private motor yacht cruising the Caribbean as a temporary deckhand, bringing hands-on enthusiasm and at least one year of deck experience to a fast-paced programme.",
       "perfil": "embarque",
       "score": 7,
       "motivo": "Barco de 100 m, es tu puesto exacto, no dice en qué puerto",
