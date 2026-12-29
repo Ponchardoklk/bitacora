@@ -1,28 +1,55 @@
 {
-  "actualizado": "2026-12-28T13:47:16.239Z",
+  "actualizado": "2026-12-29T13:12:32.029Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-12-28T13:46:24.580Z",
+      "ultimoCheck": "2026-12-29T13:11:40.737Z",
       "leidas": 0,
       "utiles": 0
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-12-28T13:46:30.855Z",
+      "ultimoCheck": "2026-12-29T13:11:47.069Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-12-28T13:46:46.868Z",
+      "ultimoCheck": "2026-12-29T13:12:02.857Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-12-28T13:47:16.213Z",
+      "ultimoCheck": "2026-12-29T13:12:32.004Z",
       "leidas": 37,
       "utiles": 30
     }
   },
   "ofertas": [
+    {
+      "id": "fe5f9625b353",
+      "puesto": "Temp Deckhand",
+      "empresa": null,
+      "barco": null,
+      "eslora": null,
+      "tipo": null,
+      "bandera": null,
+      "zona": "global",
+      "puerto": "Holland, Netherlands",
+      "duracion": null,
+      "alojamiento": "no_indicado",
+      "salarioMin": null,
+      "periodo": null,
+      "eng1": false,
+      "pb2": false,
+      "fuente": "YaCrew",
+      "url": "https://www.yacrew.com/i115202/temp-deckhand/",
+      "publicada": "2026-12-29T13:12:31.993Z",
+      "fechaFiable": false,
+      "texto": "Join a 60-metre new build project in Holland as a permanent deckhand, getting stuck into the nitty gritty of a boat build. Tender work and hands-on deck duties await.",
+      "perfil": "embarque",
+      "score": 6,
+      "motivo": "Es tu puesto exacto",
+      "watchlist": null,
+      "fueraDeAlcance": null
+    },
     {
       "id": "4b3b619c0f88",
       "puesto": "Deckhand/Diver",
