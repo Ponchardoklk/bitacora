@@ -1,25 +1,25 @@
 {
-  "actualizado": "2026-12-30T12:25:20.159Z",
+  "actualizado": "2026-12-31T12:47:56.606Z",
   "fuentes": {
     "Emplea Náutica": {
-      "ultimoCheck": "2026-12-30T12:24:28.006Z",
+      "ultimoCheck": "2026-12-31T12:47:07.026Z",
       "leidas": 0,
       "utiles": 0
     },
     "Jobs&Sea": {
-      "ultimoCheck": "2026-12-30T12:24:35.927Z",
+      "ultimoCheck": "2026-12-31T12:47:13.120Z",
       "leidas": 0,
       "utiles": 0
     },
     "InfoJobs": {
-      "ultimoCheck": "2026-12-30T12:24:51.306Z",
+      "ultimoCheck": "2026-12-31T12:47:28.475Z",
       "leidas": 0,
       "utiles": 0
     },
     "YaCrew": {
-      "ultimoCheck": "2026-12-30T12:25:20.113Z",
-      "leidas": 37,
-      "utiles": 30
+      "ultimoCheck": "2026-12-31T12:47:56.580Z",
+      "leidas": 35,
+      "utiles": 28
     }
   },
   "ofertas": [
@@ -5266,8 +5266,8 @@
       "puesto": "Deckhand",
       "empresa": null,
       "barco": null,
-      "eslora": 100,
-      "tipo": "motor",
+      "eslora": null,
+      "tipo": null,
       "bandera": null,
       "zona": "global",
       "puerto": "Pacific Ocean",
@@ -5278,13 +5278,13 @@
       "eng1": false,
       "pb2": false,
       "fuente": "YaCrew",
-      "url": "https://www.yacrew.com/i113962/deckhand/",
+      "url": "https://www.yacrew.com/i114027/deckhand/",
       "publicada": "2026-08-25T09:00:00.000Z",
       "fechaFiable": true,
-      "texto": "Perform exterior maintenance, line handling, tender operations and varnishing on a 100m+ motor yacht; conduct watches, tender driving, work at height and support the deck team.",
+      "texto": "Perform exterior maintenance, washdowns, polishing, line handling and tender operations; assist with mooring, launches, safety drills, deck equipment upkeep, watersports support, and onboard general seamanship.",
       "perfil": "embarque",
-      "score": 9,
-      "motivo": "Barco de 100 m, es tu puesto exacto",
+      "score": 6,
+      "motivo": "Es tu puesto exacto",
       "watchlist": null,
       "fueraDeAlcance": null
     },
@@ -5703,20 +5703,20 @@
       "bandera": null,
       "zona": "global",
       "puerto": "USA",
-      "duracion": null,
+      "duracion": "temporada",
       "alojamiento": "no_indicado",
       "salarioMin": null,
       "periodo": null,
       "eng1": false,
       "pb2": false,
       "fuente": "YaCrew",
-      "url": "https://www.yacrew.com/i113605/deckhand/",
+      "url": "https://www.yacrew.com/i115221/deckhand/",
       "publicada": "2026-08-13T09:00:00.000Z",
       "fechaFiable": true,
-      "texto": "Carry out exterior maintenance, polishing, line handling, tender driving and watersports operations; support guest activities, boat handling and general deck operations aboard a 90m private motor yacht.",
+      "texto": "Join a growing 90m+ private motor yacht on a dual-season itinerary, offering excellent career progression and a supportive crew culture for an experienced, qualified deckhand.",
       "perfil": "embarque",
-      "score": 7,
-      "motivo": "Barco de 90 m, es tu puesto exacto, no dice en qué puerto",
+      "score": 8,
+      "motivo": "Barco de 90 m, es tu puesto exacto, temporada completa, no dice en qué puerto",
       "watchlist": null,
       "fueraDeAlcance": null
     },
